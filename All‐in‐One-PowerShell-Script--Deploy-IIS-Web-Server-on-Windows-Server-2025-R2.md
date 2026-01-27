@@ -1,0 +1,1 @@
+This PowerShell script deploys a complete IIS web server on Windows Server 2025 R2. It installs IIS, configures the firewall to allow HTTP traffic, publishes a custom web page, and makes the server accessible in just a few minutes — ideal for Azure VM deployments and learning Windows Server administration.
